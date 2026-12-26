@@ -20,11 +20,7 @@ This is a demonstration project, not client work. All products and addresses in 
 
 ## Quick start
 
-**In the browser (WordPress Playground):**
-[open the demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/johnnygodsa/woo-back-in-stock/main/blueprint.json).
-This link needs the repository to be public on the `main` branch and has **not been verified yet**.
-
-**Locally** (Node 22+, no PHP or Docker):
+**Demo shop** (Node 22+, no PHP or Docker):
 
 ```bash
 npm start
