@@ -1,0 +1,16 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/?product=ceramic-pour-over-kettle",
+	"preferredVersions": { "php": "8.3", "wp": "latest" },
+	"features": { "networking": true },
+	"login": true,
+	"steps": [
+		{ "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" } },
+		{
+			"step": "installPlugin",
+			"pluginData": { "resource": "git:directory", "url": "https://github.com/johnnygodsa/woo-back-in-stock", "ref": "main", "refType": "branch" },
+			"options": { "targetFolderName": "woo-back-in-stock" }
+		},
+		{ "step": "runPHP", "code": "<?php define( 'DISABLE_WP_CRON', true ); require '/wordpress/wp-load.php'; require WP_PLUGIN_DIR . '/woo-back-in-stock/playground/seed.php';" }
+	]
+}

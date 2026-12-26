@@ -1,0 +1,10 @@
+{
+	"name": "johnnygodsa/woo-back-in-stock",
+	"description": "Back-in-stock email alerts for WooCommerce.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": { "php": ">=7.4" },
+	"require-dev": { "wp-coding-standards/wpcs": "^3.1" },
+	"config": { "allow-plugins": { "dealerdirect/phpcodesniffer-composer-installer": true } },
+	"scripts": { "lint": "phpcs" }
+}

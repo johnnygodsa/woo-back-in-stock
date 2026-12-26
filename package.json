@@ -1,0 +1,9 @@
+{
+	"name": "woo-back-in-stock",
+	"private": true,
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"start": "node scripts/playground.mjs serve",
+		"test": "node scripts/playground.mjs test"
+	}
+}

@@ -1,0 +1,7 @@
+.wbis { margin: 1.5em 0; padding: 1.25em; border: 1px solid #d9d9d9; border-radius: 8px; text-align: left; }
+.wbis[hidden], .wbis [hidden] { display: none; }
+.wbis h3 { margin: 0 0 .75em; font-size: 1.15em; }
+.wbis input[type="email"], .wbis select { display: block; width: 100%; box-sizing: border-box; padding: .55em; margin-top: .25em; }
+.wbis-hp { position: absolute; left: -9999px; }
+.wbis-status:empty { display: none; }
+.wbis-status { font-weight: 600; }
